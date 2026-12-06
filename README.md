@@ -4,9 +4,9 @@ Team project for the Mechanical Practice course, NYCU Department of Mechanical E
 
 ## Demo
 
-[![Demo video]](https://youtu.be/ogiKmCCKO7w)
+[[Demo video]](https://youtu.be/ogiKmCCKO7w)
 
-<sub>Click the thumbnail to watch on YouTube (unlisted).</sub>
+<sub>Click the link to watch on YouTube (unlisted).</sub>
 
 ## Poster
 
