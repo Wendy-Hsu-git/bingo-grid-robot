@@ -10,7 +10,7 @@ Team project for the Mechanical Practice course, NYCU Department of Mechanical E
 
 ## Poster
 
-[![Poster](poster/poster-preview.png)](poster/poster.pdf)
+[![Poster](poster/A7_robot_poster_EN_preview.png)](poster/A7_robot_poster_EN.pdf)
 
 <sub>Click the image to open the full-resolution PDF.</sub>
 
