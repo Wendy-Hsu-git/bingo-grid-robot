@@ -24,6 +24,9 @@ In this five-person team, I handled the electrical control of the flywheel launc
 bingo-robot/
 ├── README.md
 ├── Electrical_Hardware & Control_Design_Details.pdf (for viewing all hardware details: Motor Output Calculations and selection, MATLAB modeling, and Arduino coding in Appendix)
+└── src/    #(Arduino source code for the Upper Module and the Drive System)
+    ├── UpperModule_src.ino
+    └── DriveSystem_src.ino
 └── poster/
     ├── poster.pdf
     └── poster-preview.png
